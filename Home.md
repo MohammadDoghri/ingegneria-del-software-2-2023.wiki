@@ -44,7 +44,9 @@ Server.js = creazione del server e collegamento a mongodb.
 
 
 Sezione Sprint #1 
+
 • Goal:
+
 VETRINA: Come utente voglio avere accesso alla vetrina per visualizzare gli articoli.
 
 PRENOTAZIONI : Come utente voglio verificare la disponibilità di un mezzo in un determinato giorno e voglio prenotare un determinato numero di biciclette.
