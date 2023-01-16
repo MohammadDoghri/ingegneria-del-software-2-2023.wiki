@@ -5,6 +5,7 @@ Questa è una fork della repository che abbiamo usato per collaborare, riscontra
 
 Sezione Introduttiva
 • Membri del Team:
+
 [Mohammad Doghri](https://github.com/MohammadDoghri)
 
 [Davide Battaglia](https://github.com/DavideBattaglia)
