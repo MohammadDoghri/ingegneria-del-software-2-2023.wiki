@@ -2,7 +2,6 @@ Welcome to the ingegneria-del-software-2-2023 wiki!
 
 Questa è una fork della repository che abbiamo usato per collaborare, riscontrando problemi con heroku usando l'altra.
 
-https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing
 
 Sezione Introduttiva
 • Membri del Team:
@@ -51,7 +50,7 @@ CARRELLO: Come utente voglio poter visualizzare tutti gli articoli che sto per p
 REGISTRAZIONE: Come nuovo utente voglio registrarmi al sito per poterci accedere.
 LOG IN: Come utente voglio identificarmi  per poter accedere al sito web.
 • Sprint Planning https://docs.google.com/spreadsheets/d/1vsTw-EpXHAbIw0T-XN9pxV8DzcTFY4fyV9VzreHd2pI/edit?usp=sharing
-• Test cases (Inserire link allo spreadsheet dei test cases per lo sprint)
+• Test cases ([link allo spreadsheet dei test cases per lo sprint](https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing))
 • Sprint retrospective: abbiamo deciso di eliminare almeno per il momento la sezione carrello, perché ci siamo resi conto non sia fondamentale per il progetto.
 
 Sezione Sprint #2 
@@ -61,7 +60,7 @@ UTENTE ADMIN: abbiamo inserito una differenziazione tra utenti;
 FUNZIONE LIBERA: funzione per rendere nuovamente disponibili tutte le bici del database.
 • Sprint Planning (Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con 
 tabella e burndown chart)
-• Test cases (Inserire link allo spreadsheet dei test cases per lo sprint)
+• Test cases ([link allo spreadsheet dei test cases per lo sprint](https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing))
 • Sprint review (Commentare aspetti rilevanti del meeting: demo e discussione successiva)
 • Product backlog refinement (Commentare aspetti rilevanti del meeting e variazioni al product 
 backlog)
