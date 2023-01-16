@@ -11,7 +11,7 @@ Definizione di Done:
 
 Il codice è revisionato/testato da un altro membro del team la documentazione è scritta e revisionata Il codice è adeguatamente commentato Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale Il codice deve essere condiviso su github https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing
 
-Sprint 1: https://docs.google.com/spreadsheets/d/1vsTw-EpXHAbIw0T-XN9pxV8DzcTFY4fyV9VzreHd2pI/edit?usp=sharing
+Sprint 1: 
 
 Sezione Introduttiva
 • Membri del Team:
@@ -23,13 +23,19 @@ Davide Battaglia (https://github.com/DavideBattaglia)
 Marco Bertolini (https://github.com/MarcoBertolini1998)
 
 • Project idea: applicazione per rendere disponibili e noleggiare le proprie biciclette 
+
 • Links
+
 • Github repository: https://github.com/MohammadDoghri/ingegneria-del-software-2-2023/
+
 • Api docs: https://rentbike.herokuapp.com/api-docs/
+
 • Heroku: https://rentbike.herokuapp.com/
 
 Sezione generale
-• Organizzazione Repository
+
+• Organizzazione Repository:
+
 Models = modelli per creazione collections database;
 
 Test = racchiude i file .js per la fase di test;
@@ -41,10 +47,13 @@ Vievs = raccoglie tutte le pagine .ejs;
 Server.js = creazione del server e collegamento a mongodb.
 
 • Strategia di Branching: 
+
 • Product backlog ([link a Milestone #4](https://docs.google.com/document/d/1nPuM-8mJvaq38wRGazf-ADvMYxeSWDWmGBdxsxJnWlE/edit?usp=sharing))
+
 • Definizione di “Done” : Il codice è revisionato/testato da un altro membro del team la documentazione è scritta e revisionata Il codice è adeguatamente commentato Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale Il codice deve essere condiviso su github 
 
-Sezione Sprint #1
+
+Sezione Sprint #1 https://docs.google.com/spreadsheets/d/1vsTw-EpXHAbIw0T-XN9pxV8DzcTFY4fyV9VzreHd2pI/edit?usp=sharing
 • Goal (Inserire breve descrizione del goal dello sprint)
 • Sprint Planning (Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con 
 tabella e burndown chart)
