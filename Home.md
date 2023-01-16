@@ -73,8 +73,7 @@ UTENTE ADMIN: abbiamo inserito una differenziazione tra utenti;
 
 FUNZIONE LIBERA: funzione per rendere nuovamente disponibili tutte le bici del database.
 
-• Sprint Planning (Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con 
-tabella e burndown chart)
+• [Sprint Planning](https://docs.google.com/spreadsheets/d/1XYy527oJo29UgaKQKvjL4je8ju416ujqGyDEKYiXZmc/edit?usp=sharing) 
 
 • Test cases ([link allo spreadsheet dei test cases per lo sprint](https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing))
 
