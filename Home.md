@@ -31,10 +31,15 @@ Marco Bertolini (https://github.com/MarcoBertolini1998)
 Sezione generale
 • Organizzazione Repository
 Models = modelli per creazione collections database;
+
 Test = racchiude i file .js per la fase di test;
+
 Routes = racchiude tutte le api;
+
 Vievs = raccoglie tutte le pagine .ejs;
+
 Server.js = creazione del server e collegamento a mongodb.
+
 • Strategia di Branching: 
 • Product backlog ([link a Milestone #4](https://docs.google.com/document/d/1nPuM-8mJvaq38wRGazf-ADvMYxeSWDWmGBdxsxJnWlE/edit?usp=sharing))
 • Definizione di “Done” : Il codice è revisionato/testato da un altro membro del team la documentazione è scritta e revisionata Il codice è adeguatamente commentato Le richieste delle user stories devono essere soddisfatte almeno in modo essenziale Il codice deve essere condiviso su github 
