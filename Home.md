@@ -77,16 +77,10 @@ FUNZIONE LIBERA: funzione per rendere nuovamente disponibili tutte le bici del d
 
 • Test cases ([link allo spreadsheet dei test cases per lo sprint](https://docs.google.com/spreadsheets/d/1vbXQQnv6DBWDA3S-jbGIcikTsy4XTv8VRhtxFayY_m0/edit?usp=sharing))
 
-• Sprint review (Commentare aspetti rilevanti del meeting: demo e discussione successiva)
-
-• Product backlog refinement (Commentare aspetti rilevanti del meeting e variazioni al product 
-backlog)
-
-• Sprint retrospective (Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione 
-di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
+• Sprint retrospective: durante la progettazione ci siamo accorti che fosse necessaria una funzione per cambiare la password sapendo la propria email
 
 Sezione finale
 
-• Diagramma infrastrutturale del deploy finale, CI/CD, stack tecnologico utilizzato
+• Lo stack utilizzato e' quello di nodejs express mongoDB per il bakend e pagine ejs per il front il prodotto viene automaticamente deployed su Heroku ad ogni cambiamento alla main branch
 
-• Conclusioni
+• Conclusioni: l'applicazione da noi creata ci sembra efficacie e funzionale seppur essenziale
