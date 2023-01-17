@@ -14,7 +14,7 @@ Sezione Introduttiva
 
 • Project idea: applicazione per rendere disponibili e noleggiare le proprie biciclette 
 
-• Links
+Links:
 
 • [Github repository](https://github.com/MohammadDoghri/ingegneria-del-software-2-2023/)
 
@@ -24,12 +24,10 @@ Sezione Introduttiva
 
 > UTENTE COMUNE
 > > email: "user@user"
-
 > > password: "user"
 
 > UTENTE ADMIN (possibilità di rendere tutte le bici nuovamente disponibili)
 > > email: "admin@admin"
-
 > > password: "admin"
 
 
