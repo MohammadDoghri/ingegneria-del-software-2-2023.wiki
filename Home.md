@@ -22,6 +22,16 @@ Sezione Introduttiva
 
 • [Heroku](https://rentbike.herokuapp.com/)
 
+> UTENTE COMUNE
+> > email: "user@user"
+> > password: "user"
+
+> UTENTE ADMIN (possibilità di rendere tutte le bici nuovamente disponibili)
+> > email: "admin@admin"
+> > password: "admin"
+
+
+
 Sezione generale
 
 • Organizzazione Repository:
